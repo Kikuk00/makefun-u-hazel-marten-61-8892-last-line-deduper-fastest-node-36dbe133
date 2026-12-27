@@ -1,8 +1,8 @@
 # Last-Line Deduper — backwards byte walk, exact hash table
 
-https://make.fun/badge/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133.svg
-https://make.fun/badge/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133/Kikuk00/makefun-u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133/rank.svg
-https://make.fun/badge/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133/Kikuk00/makefun-u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133/reward.svg
+[![make.fun](https://make.fun/badge/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133)
+[![rank](https://make.fun/badge/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133/Kikuk00/makefun-u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133)
+[![reward](https://make.fun/badge/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133/Kikuk00/makefun-u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133)
 
 Keeps each distinct line's **last** occurrence, in the order of those last
 places, byte-exactly, with as little CPU as possible.
