@@ -28,3 +28,5 @@ places, byte-exactly, with as little CPU as possible.
   a native `indexOf` and written straight through.
 
 Node 22, standard library only (`node:fs`), no arguments, exit 0.
+
+Exact byte-compare on every hash hit: collisions cost time, never correctness.
